@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Poe2CraftHelper.App", "Poe2CraftHelper.App\Poe2CraftHelper.App.csproj", "{0F7A1A33-FCEB-48C5-9DCD-15EC8784327D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Poe2CraftHelper.Core", "Poe2CraftHelper.Core\Poe2CraftHelper.Core.csproj", "{9E7C2787-4155-430D-8135-C02F984B142A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Poe2CraftHelper.Db", "Poe2CraftHelper.Db\Poe2CraftHelper.Db.csproj", "{105EC508-4129-4793-A6DF-92565C5C6E44}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Poe2CraftHelper.Poe2DbClient", "Poe2CraftHelper.Poe2DbClient\Poe2CraftHelper.Poe2DbClient.csproj", "{AE903B6D-7C07-4406-89E5-9005EE8E2B9F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Poe2CraftHelper.Poe2DbClient.Tests", "Poe2CraftHelper.Poe2DbClient.Tests\Poe2CraftHelper.Poe2DbClient.Tests.csproj", "{13A8C6D1-B407-4120-A852-4307A62D6C79}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0F7A1A33-FCEB-48C5-9DCD-15EC8784327D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0F7A1A33-FCEB-48C5-9DCD-15EC8784327D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0F7A1A33-FCEB-48C5-9DCD-15EC8784327D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0F7A1A33-FCEB-48C5-9DCD-15EC8784327D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9E7C2787-4155-430D-8135-C02F984B142A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9E7C2787-4155-430D-8135-C02F984B142A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9E7C2787-4155-430D-8135-C02F984B142A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9E7C2787-4155-430D-8135-C02F984B142A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{105EC508-4129-4793-A6DF-92565C5C6E44}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{105EC508-4129-4793-A6DF-92565C5C6E44}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{105EC508-4129-4793-A6DF-92565C5C6E44}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{105EC508-4129-4793-A6DF-92565C5C6E44}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AE903B6D-7C07-4406-89E5-9005EE8E2B9F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AE903B6D-7C07-4406-89E5-9005EE8E2B9F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AE903B6D-7C07-4406-89E5-9005EE8E2B9F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AE903B6D-7C07-4406-89E5-9005EE8E2B9F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{13A8C6D1-B407-4120-A852-4307A62D6C79}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13A8C6D1-B407-4120-A852-4307A62D6C79}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13A8C6D1-B407-4120-A852-4307A62D6C79}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13A8C6D1-B407-4120-A852-4307A62D6C79}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
