@@ -4,6 +4,6 @@
              xmlns:local="clr-namespace:Poe2CraftHelper.App"
              StartupUri="MainWindow.xaml">
     <Application.Resources>
-         
+
     </Application.Resources>
 </Application>

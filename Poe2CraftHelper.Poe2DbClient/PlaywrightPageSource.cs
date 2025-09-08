@@ -2,6 +2,7 @@
 using Microsoft.Playwright;
 
 namespace Poe2CraftHelper.Poe2DbClient;
+
 public sealed class PlaywrightPageSource(IPlaywright playwright, IBrowser browser) : IPageSource, IAsyncDisposable
 {
     public static async Task<PlaywrightPageSource> CreateAsync(bool headless = true)

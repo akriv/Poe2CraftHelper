@@ -7,6 +7,9 @@ namespace Poe2CraftHelper.Poe2DbClient;
 
 public sealed class Poe2DbAffixParser : IAffixParser
 {
+    private static readonly Regex TagRegex =
+        new(@"data-tag='([^']+)'", RegexOptions.Compiled | RegexOptions.CultureInvariant);
+
     public List<AffixFamily> Parse(string itemsBackupJson, string parsedSubtype)
     {
         try
@@ -29,33 +32,34 @@ public sealed class Poe2DbAffixParser : IAffixParser
             var families = new List<AffixFamily>();
             foreach (var g in groups)
             {
-                var tags = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+                var tags = new List<string>();
+                var seen = new HashSet<string>(StringComparer.Ordinal);
                 foreach (var m in g)
                 {
                     foreach (var span in m.mod_no ?? Enumerable.Empty<string>())
                     {
-                        var mt = Regex.Match(span ?? "", "data-tag='([^']+)'");
-                        if (mt.Success) tags.Add(mt.Groups[1].Value);
+                        var mt = TagRegex.Match(span);
+                        if (!mt.Success) continue;
+
+                        var tag = mt.Groups[1].Value;
+                        if (seen.Add(tag))
+                            tags.Add(tag);
                     }
                 }
-
                 var totalTiers = g.Count();
                 //Basically here I hope the Poe2db affix data is already ordered by level to calculate tier of affix
-                var affixTiers = g.Select((m, index) => new AffixTier
-                    {
-                        Code = m.Code ?? "",
-                        TierName = m.Name ?? "",
-                        Level = ToInt(m.Level),
-                        Weight = ToInt(m.DropChance),
-                        Description = CleanHtml(m.str),
-                        Tier = totalTiers - index,
-                    })
-                    .OrderBy(t => t.Level).ToList();
+                var affixTiers = g.Select((m, index) => new AffixTier(
+                    m.Code ?? "",
+                    m.Name ?? "",
+                    ToInt(m.Level),
+                    ToInt(m.DropChance),
+                    CleanHtml(m.str),
+                    totalTiers - index
+                )).OrderBy(t => t.Level);
 
                 var fam = new AffixFamily
-                {
-                    Name = g.Key.AffixFamilyName, Type = g.Key.Type, AffixForType = parsedSubtype, Keywords = tags, Tiers = affixTiers
-                };
+                (parsedSubtype, g.Key.AffixFamilyName, g.Key.Type, tags.ToArray(),
+                    affixTiers.ToArray());
                 families.Add(fam);
             }
 
@@ -69,6 +73,7 @@ public sealed class Poe2DbAffixParser : IAffixParser
     }
 
     private static int ToInt(string? s) => int.TryParse(s, out var v) ? v : 0;
+
     private static string CleanHtml(string? s)
     {
         if (string.IsNullOrWhiteSpace(s)) return "";

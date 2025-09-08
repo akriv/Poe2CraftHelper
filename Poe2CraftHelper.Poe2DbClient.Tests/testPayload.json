@@ -1,0 +1,324 @@
+﻿{
+  "normal": [
+    {
+      "Name": "of the Brute",
+      "Code": "Strength1",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": [
+        "Strength"
+      ],
+      "DropChance": "250",
+      "str": "<span class='mod-value'>+(5&ndash;8)</span> to <a data-keyword=\"Strength\" href=\"Strength\" class=\"KeywordPopups\" data-hover=\"?s=Data%5CKeywordPopups%2FStrength\">Strength</a>",
+      "fossil_no": [
+        "attribute"
+      ],
+      "mod_no": [
+        "<span class='badge bg-primary ' data-tag='attribute'>attribute</span>"
+      ],
+      "mod_fossil_item": [
+      ],
+      "CorrectGroup": "Strength"
+    },
+    {
+      "Name": "of the Wrestler",
+      "Code": "Strength2",
+      "Level": "11",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": [
+        "Strength"
+      ],
+      "DropChance": "250",
+      "str": "<span class='mod-value'>+(9&ndash;12)</span> to <a data-keyword=\"Strength\" href=\"Strength\" class=\"KeywordPopups\" data-hover=\"?s=Data%5CKeywordPopups%2FStrength\">Strength</a>",
+      "fossil_no": [
+        "attribute"
+      ],
+      "mod_no": [
+        "<span class='badge bg-primary ' data-tag='attribute'>attribute</span>"
+      ],
+      "mod_fossil_item": [
+      ],
+      "CorrectGroup": "Strength"
+    },
+    {
+      "Name": "of the Bear",
+      "Code": "Strength3",
+      "Level": "22",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": [
+        "Strength"
+      ],
+      "DropChance": "250",
+      "str": "<span class='mod-value'>+(13&ndash;16)</span> to <a data-keyword=\"Strength\" href=\"Strength\" class=\"KeywordPopups\" data-hover=\"?s=Data%5CKeywordPopups%2FStrength\">Strength</a>",
+      "fossil_no": [
+        "attribute"
+      ],
+      "mod_no": [
+        "<span class='badge bg-primary ' data-tag='attribute'>attribute</span>"
+      ],
+      "mod_fossil_item": [
+      ],
+      "CorrectGroup": "Strength"
+    },
+    {
+      "Name": "of the Lion",
+      "Code": "Strength4",
+      "Level": "33",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": [
+        "Strength"
+      ],
+      "DropChance": "250",
+      "str": "<span class='mod-value'>+(17&ndash;20)</span> to <a data-keyword=\"Strength\" href=\"Strength\" class=\"KeywordPopups\" data-hover=\"?s=Data%5CKeywordPopups%2FStrength\">Strength</a>",
+      "fossil_no": [
+        "attribute"
+      ],
+      "mod_no": [
+        "<span class='badge bg-primary ' data-tag='attribute'>attribute</span>"
+      ],
+      "mod_fossil_item": [
+      ],
+      "CorrectGroup": "Strength"
+    },
+    {
+      "Name": "of the Gorilla",
+      "Code": "Strength5",
+      "Level": "44",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": [
+        "Strength"
+      ],
+      "DropChance": "250",
+      "str": "<span class='mod-value'>+(21&ndash;24)</span> to <a data-keyword=\"Strength\" href=\"Strength\" class=\"KeywordPopups\" data-hover=\"?s=Data%5CKeywordPopups%2FStrength\">Strength</a>",
+      "fossil_no": [
+        "attribute"
+      ],
+      "mod_no": [
+        "<span class='badge bg-primary ' data-tag='attribute'>attribute</span>"
+      ],
+      "mod_fossil_item": [
+      ],
+      "CorrectGroup": "Strength"
+    },
+    {
+      "Name": "of the Goliath",
+      "Code": "Strength6",
+      "Level": "55",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": [
+        "Strength"
+      ],
+      "DropChance": "250",
+      "str": "<span class='mod-value'>+(25&ndash;27)</span> to <a data-keyword=\"Strength\" href=\"Strength\" class=\"KeywordPopups\" data-hover=\"?s=Data%5CKeywordPopups%2FStrength\">Strength</a>",
+      "fossil_no": [
+        "attribute"
+      ],
+      "mod_no": [
+        "<span class='badge bg-primary ' data-tag='attribute'>attribute</span>"
+      ],
+      "mod_fossil_item": [
+      ],
+      "CorrectGroup": "Strength"
+    },
+    {
+      "Name": "of the Leviathan",
+      "Code": "Strength7",
+      "Level": "66",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": [
+        "Strength"
+      ],
+      "DropChance": "250",
+      "str": "<span class='mod-value'>+(28&ndash;30)</span> to <a data-keyword=\"Strength\" href=\"Strength\" class=\"KeywordPopups\" data-hover=\"?s=Data%5CKeywordPopups%2FStrength\">Strength</a>",
+      "fossil_no": [
+        "attribute"
+      ],
+      "mod_no": [
+        "<span class='badge bg-primary ' data-tag='attribute'>attribute</span>"
+      ],
+      "mod_fossil_item": [
+      ],
+      "CorrectGroup": "Strength"
+    },
+    {
+      "Name": "of the Titan",
+      "Code": "Strength8",
+      "Level": "74",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": [
+        "Strength"
+      ],
+      "DropChance": "250",
+      "str": "<span class='mod-value'>+(31&ndash;33)</span> to <a data-keyword=\"Strength\" href=\"Strength\" class=\"KeywordPopups\" data-hover=\"?s=Data%5CKeywordPopups%2FStrength\">Strength</a>",
+      "fossil_no": [
+        "attribute"
+      ],
+      "mod_no": [
+        "<span class='badge bg-primary ' data-tag='attribute'>attribute</span>"
+      ],
+      "mod_fossil_item": [
+      ],
+      "CorrectGroup": "Strength"
+    },
+    {
+      "Name": "of the Pupil",
+      "Code": "Intelligence1",
+      "Level": "1",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": [
+        "Intelligence"
+      ],
+      "DropChance": "750",
+      "str": "<span class='mod-value'>+(5&ndash;8)</span> to <a data-keyword=\"Intelligence\" href=\"Intelligence\" class=\"KeywordPopups\" data-hover=\"?s=Data%5CKeywordPopups%2FIntelligence\">Intelligence</a>",
+      "fossil_no": [
+        "attribute"
+      ],
+      "mod_no": [
+        "<span class='badge bg-primary ' data-tag='attribute'>attribute</span>"
+      ],
+      "mod_fossil_item": [
+      ],
+      "CorrectGroup": "Intelligence"
+    },
+    {
+      "Name": "of the Student",
+      "Code": "Intelligence2",
+      "Level": "11",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": [
+        "Intelligence"
+      ],
+      "DropChance": "750",
+      "str": "<span class='mod-value'>+(9&ndash;12)</span> to <a data-keyword=\"Intelligence\" href=\"Intelligence\" class=\"KeywordPopups\" data-hover=\"?s=Data%5CKeywordPopups%2FIntelligence\">Intelligence</a>",
+      "fossil_no": [
+        "attribute"
+      ],
+      "mod_no": [
+        "<span class='badge bg-primary ' data-tag='attribute'>attribute</span>"
+      ],
+      "mod_fossil_item": [
+      ],
+      "CorrectGroup": "Intelligence"
+    },
+    {
+      "Name": "of the Prodigy",
+      "Code": "Intelligence3",
+      "Level": "22",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": [
+        "Intelligence"
+      ],
+      "DropChance": "750",
+      "str": "<span class='mod-value'>+(13&ndash;16)</span> to <a data-keyword=\"Intelligence\" href=\"Intelligence\" class=\"KeywordPopups\" data-hover=\"?s=Data%5CKeywordPopups%2FIntelligence\">Intelligence</a>",
+      "fossil_no": [
+        "attribute"
+      ],
+      "mod_no": [
+        "<span class='badge bg-primary ' data-tag='attribute'>attribute</span>"
+      ],
+      "mod_fossil_item": [
+      ],
+      "CorrectGroup": "Intelligence"
+    },
+    {
+      "Name": "of the Augur",
+      "Code": "Intelligence4",
+      "Level": "33",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": [
+        "Intelligence"
+      ],
+      "DropChance": "750",
+      "str": "<span class='mod-value'>+(17&ndash;20)</span> to <a data-keyword=\"Intelligence\" href=\"Intelligence\" class=\"KeywordPopups\" data-hover=\"?s=Data%5CKeywordPopups%2FIntelligence\">Intelligence</a>",
+      "fossil_no": [
+        "attribute"
+      ],
+      "mod_no": [
+        "<span class='badge bg-primary ' data-tag='attribute'>attribute</span>"
+      ],
+      "mod_fossil_item": [
+      ],
+      "CorrectGroup": "Intelligence"
+    },
+    {
+      "Name": "of the Philosopher",
+      "Code": "Intelligence5",
+      "Level": "44",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": [
+        "Intelligence"
+      ],
+      "DropChance": "750",
+      "str": "<span class='mod-value'>+(21&ndash;24)</span> to <a data-keyword=\"Intelligence\" href=\"Intelligence\" class=\"KeywordPopups\" data-hover=\"?s=Data%5CKeywordPopups%2FIntelligence\">Intelligence</a>",
+      "fossil_no": [
+        "attribute"
+      ],
+      "mod_no": [
+        "<span class='badge bg-primary ' data-tag='attribute'>attribute</span>"
+      ],
+      "mod_fossil_item": [
+      ],
+      "CorrectGroup": "Intelligence"
+    },
+    {
+      "Name": "of the Sage",
+      "Code": "Intelligence6",
+      "Level": "55",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": [
+        "Intelligence"
+      ],
+      "DropChance": "750",
+      "str": "<span class='mod-value'>+(25&ndash;27)</span> to <a data-keyword=\"Intelligence\" href=\"Intelligence\" class=\"KeywordPopups\" data-hover=\"?s=Data%5CKeywordPopups%2FIntelligence\">Intelligence</a>",
+      "fossil_no": [
+        "attribute"
+      ],
+      "mod_no": [
+        "<span class='badge bg-primary ' data-tag='attribute'>attribute</span>"
+      ],
+      "mod_fossil_item": [
+      ],
+      "CorrectGroup": "Intelligence"
+    },
+    {
+      "Name": "of the Savant",
+      "Code": "Intelligence7",
+      "Level": "66",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": [
+        "Intelligence"
+      ],
+      "DropChance": "750",
+      "str": "<span class='mod-value'>+(28&ndash;30)</span> to <a data-keyword=\"Intelligence\" href=\"Intelligence\" class=\"KeywordPopups\" data-hover=\"?s=Data%5CKeywordPopups%2FIntelligence\">Intelligence</a>",
+      "fossil_no": [
+        "attribute"
+      ],
+      "mod_no": [
+        "<span class='badge bg-primary ' data-tag='attribute'>attribute</span>"
+      ],
+      "mod_fossil_item": [
+      ],
+      "CorrectGroup": "Intelligence"
+    },
+    {
+      "Name": "of the Virtuoso",
+      "Code": "Intelligence8",
+      "Level": "74",
+      "ModGenerationTypeID": "2",
+      "ModFamilyList": [
+        "Intelligence"
+      ],
+      "DropChance": "750",
+      "str": "<span class='mod-value'>+(31&ndash;33)</span> to <a data-keyword=\"Intelligence\" href=\"Intelligence\" class=\"KeywordPopups\" data-hover=\"?s=Data%5CKeywordPopups%2FIntelligence\">Intelligence</a>",
+      "fossil_no": [
+        "attribute"
+      ],
+      "mod_no": [
+        "<span class='badge bg-primary ' data-tag='attribute'>attribute</span>"
+      ],
+      "mod_fossil_item": [
+      ],
+      "CorrectGroup": "Intelligence"
+    }
+  ]
+}

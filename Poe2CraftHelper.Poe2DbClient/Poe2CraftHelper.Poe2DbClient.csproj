@@ -7,11 +7,11 @@
     </PropertyGroup>
 
     <ItemGroup>
-      <ProjectReference Include="..\Poe2CraftHelper.Core\Poe2CraftHelper.Core.csproj" />
+        <ProjectReference Include="..\Poe2CraftHelper.Core\Poe2CraftHelper.Core.csproj"/>
     </ItemGroup>
 
     <ItemGroup>
-      <PackageReference Include="Microsoft.Playwright" Version="1.55.0" />
+        <PackageReference Include="Microsoft.Playwright" Version="1.55.0"/>
     </ItemGroup>
 
 </Project>

@@ -6,5 +6,4 @@ public sealed class FetchResult
 {
     public List<AffixFamily> AffixList { get; set; } = new();
     public Metadata.Metadata Metadata { get; set; } = new() { Id = "" };
-    
 }
